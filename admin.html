@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/admin.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Admin Panel</h2>
+
+        <h3>Add Teacher</h3>
+        <input type="text" id="tname" placeholder="Teacher Name">
+        <input type="text" id="dept" placeholder="Department">
+        <input type="text" id="subject" placeholder="Subject">
+
+        <button onclick="addTeacher(
+    document.getElementById('tname').value,
+    document.getElementById('dept').value,
+    document.getElementById('subject').value
+  )">Add Teacher</button>~
+
+        <hr>
+
+        <h3>Approve Students</h3>
+        <input type="text" id="uid" placeholder="Student UID">
+        <button onclick="approveStudent(
+    document.getElementById('uid').value
+  )">Approve</button>
+
+        <br><br>
+        <a href="index.html">Logout</a>
+    </div>
+</body>
+
+</html>

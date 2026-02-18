@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/student.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Student Dashboard</h2>
+
+        <h3>Search Teacher</h3>
+        <input type="text" id="searchName" placeholder="Teacher Name">
+        <button onclick="searchTeacher(
+    document.getElementById('searchName').value
+  )">Search</button>
+
+        <hr>
+
+        <h3>Book Appointment</h3>
+        <input type="text" id="teacherId" placeholder="Teacher ID">
+        <input type="date" id="date">
+        <input type="text" id="message" placeholder="Purpose / Message">
+
+        <button onclick="bookAppointment(
+    'STUDENT_ID',
+    document.getElementById('teacherId').value,
+    document.getElementById('date').value,
+    document.getElementById('message').value
+  )">Book Appointment</button>
+
+        <br><br>
+        <a href="index.html">Logout</a>
+    </div>
+</body>
+
+</html>
